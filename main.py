@@ -146,7 +146,7 @@ def continue_appointment_conversation(conversation, appointment_manager):
             user_input = input("\nYou: ").strip()
 
             # Check exit conditions
-            if user_input.lower() in ['exit', 'quit', 'cancel', 'stop booking']:
+            if user_input.lower() in ['exit', 'quit', 'cancel', 'stop booking', 'q']:
                 print("Assistant: Appointment cancelled, returning to main conversation")
                 return
 
